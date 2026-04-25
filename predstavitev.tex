@@ -22,21 +22,64 @@
 \setbeamertemplate{footline}{}
 \setbeamertemplate{navigation symbols}{}
 \setbeamertemplate{itemize item}[circle]
+\definecolor{AccentColor}{RGB}{0,0,0} % Change this one line to customize accent color.
 \setbeamercolor{itemize item}{fg=black}
-\setbeamercolor{block title}{fg=white, bg=black}
-\setbeamercolor{title}{fg=white, bg=black}
+\setbeamercolor{title}{fg=white, bg=AccentColor}
 \setbeamercolor{block body}{fg=black, bg=white}
-\setbeamercolor{frametitle}{fg=white, bg=black}
+\setbeamercolor{frametitle}{fg=white, bg=AccentColor}
+\setbeamercolor{block title}{fg=white, bg=AccentColor}
+\setbeamercolor{block title example}{fg=white, bg=AccentColor}
+\setbeamercolor{block title alerted}{fg=white, bg=AccentColor}
+\setbeamercolor{block body example}{fg=black, bg=white}
+\setbeamercolor{block body alerted}{fg=black, bg=white}
 
 
 \title{Example title}
 \author{Avtor Avtoršek}
 \institute{Institut za Avtorjevanje}
+\date{\today}
 
 \begin{document}
 
 \begin{frame}
 \titlepage
+\end{frame}
+
+\begin{frame}{Motivacija}
+\begin{itemize}
+\item Predloga je pripravljena za hitro uporabo.
+\item Vključuje zglede za izreke in bloke.
+\item Barvna shema je preprosta in kontrastna.
+\end{itemize}
+\end{frame}
+
+\begin{frame}{Definicija in izrek}
+\begin{definicija}
+Zaporedje $(a_n)$ konvergira proti $L$, če za vsak $\varepsilon > 0$ obstaja
+$N$, da za vsak $n \ge N$ velja $|a_n - L| < \varepsilon$.
+\end{definicija}
+
+\begin{izrek}
+\(a_n = 1/n\) konvergira proti $0$.
+\end{izrek}
+\end{frame}
+
+\begin{frame}{Bloki}
+\begin{block}{Ključna ideja}
+Pri predstavitvah naj bo na posameznem diapozitivu ena osrednja misel.
+\end{block}
+
+\begin{exampleblock}{Primer}
+Namesto dolgih odstavkov uporabite kratke točke in formule.
+\end{exampleblock}
+\end{frame}
+
+\begin{frame}{Povzetek}
+\begin{itemize}
+\item Čista in enostavna struktura diapozitivov.
+\item Primer matematične vsebine.
+\item Predloga pripravljena za prilagoditev tematiki.
+\end{itemize}
 \end{frame}
 
 \end{document}
