@@ -1,0 +1,72 @@
+\documentclass[a4paper,12pt]{article}
+
+\usepackage[slovene]{babel}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+
+\usepackage{amsfonts,amssymb,amsmath,amsthm}
+\usepackage{csquotes}
+\usepackage{url}
+\usepackage{biblatex}
+\addbibresource{viri.bib}
+\usepackage[hidelinks]{hyperref}
+
+
+% \def\R{\mathbb{R}}
+
+% \DeclareMathOperator{\sgn}{sgn}
+
+\newtheorem{izrek}{Izrek}
+\newtheorem{trditev}[izrek]{Trditev}
+\newtheorem{posledica}[izrek]{Posledica}
+\newtheorem{lema}[izrek]{Lema}
+\newtheorem{opomba}[izrek]{Opomba}
+\newtheorem{definicija}[izrek]{Definicija}
+\newtheorem{primer}[izrek]{Primer}
+
+\title{Naslov}
+\author{Avtor}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Kratek povzetek: v tem primeru poka\v zemo osnovno strukturo matemati\v cnega
+\v clanka z zgledom citiranja in bibliografije.
+\end{abstract}
+
+\tableofcontents
+
+\section{Uvod}
+Predloga vsebuje primer citata \parencite{knuth1984texbook} in sklic na spletni
+vir \parencite{latex-project}.
+
+\section{Osnovni primeri}
+\subsection{Definicija in izrek}
+\begin{definicija}
+Naj bo $A \subseteq \mathbb{R}$. Mno\v zica $A$ je omejena navzgor, \v ce obstaja
+$M \in \mathbb{R}$, da za vsak $x \in A$ velja $x \le M$.
+\end{definicija}
+
+\begin{izrek}
+Vsaka neprazna in navzgor omejena podmno\v zica realnih \v stevil ima supremum.
+\end{izrek}
+
+\begin{proof}
+Gre za standardno lastnost popolnosti realnih \v stevil.
+\end{proof}
+
+\subsection{Ena\v cba}
+Pitagorov izrek lahko zapi\v semo kot
+\[
+a^2 + b^2 = c^2.
+\]
+
+\section{Zaklju\v cek}
+Predloga naj slu\v zi kot osnova; raz\v sirite jo glede na potrebe projekta.
+
+\printbibliography
+
+\end{document}
